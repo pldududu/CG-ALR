@@ -1,0 +1,28 @@
+# Core numerical & utilities
+numpy
+pandas
+scipy
+scikit-learn
+pillow
+
+# Deep learning
+torch
+torchvision
+
+# Datasets (for mini-ImageNet via Hugging Face)
+datasets
+huggingface-hub 
+ 
+# TDA 
+ripser
+persim
+
+# Graph learning (PyTorch Geometric)
+pyg-lib
+torch-geometric
+torch-scatter
+torch-sparse
+torch-cluster
+
+# DoG optimizer
+dog-optimizer
